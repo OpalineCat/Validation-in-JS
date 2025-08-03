@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>
+            Friendship Day
+        </title>
+        <style>
+            h1{
+                color: rgb(7, 7, 110);
+                font-size: 100;
+            }
+            p{
+                font-size: 18px;
+                background-color: rgb(174, 252, 253);
+            }
+            fieldset{
+                box-shadow: 6px 6px 6px rgb(14, 14, 71);
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <h1>
+                Friendship Day!!!
+            </h1>
+        </center>
+        <img src="https://currentaffairs.adda247.com/wp-content/uploads/multisite/sites/5/2025/08/02144350/National-Friendship-Day-2025-When-and-How-it-is-Celebrated.png" alt="img">
+        <p>After a tough year, friends have proven they have always been there for us. Choose Friendship Day 2025 to appreciate the connections you have in life or use this holiday to reach out to past friends and rekindle that bond.
+<br>
+National Friendship Day occurs every year on the first Sunday of August — August 3, 2025 — and celebrates the importance of loving, platonic relationships. Friendships are the purest type of human relationships. For more than a century, we’ve celebrated the strength of friendship, and thanks to social media, we’re able to continue celebrating with our friends no matter where they are in the world.
+</p>
+<center>
+    <form name="myForm" onsubmit="validate()">
+        <fieldset>
+            <label>What is your nick-name?
+            </label>
+            <br>
+            <input type="text" name="fname">
+            <br>
+            <label>Why do you like to be friends with me?
+            </label>
+            <br>
+            <input type="text" name="fwhy">
+            <br>
+            <input type="submit">
+        </fieldset>
+    </form>
+    <p id="p1p"></p>
+</center>
+<script>
+    function validate(){
+        var x= document.forms['myForm']['fname'].value;
+        var y= document.forms['myForm']['fwhy'].value;
+        if(x == "" & y == ""){
+            alert('Fields must be filled out!')
+        }
+        else{
+alert("Hi "+x+" Thanks for Sharing!!!!!!")
+        }
+
+    }
+</script>
+    </body>
+</html>
